@@ -1016,6 +1016,8 @@ def main():
     total = len(ISSUES)
     # counts by primary area label
     from collections import Counter
+import utils.transport
+import utils.session
     by_area = Counter()
     for _, labels, _, _ in ISSUES:
         area = next((l for l in labels if l.startswith("area:")), "area:?")
